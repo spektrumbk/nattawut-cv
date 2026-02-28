@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - ณัฐวุฒิ บัวกล้า (v2)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --text-dark: #1f2937;
+            --text-gray: #4b5563;
+            --bg-light: #f3f4f6;
+            --white: #ffffff;
+            --border-color: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cv-wrapper {
+            background-color: var(--white);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-top: 6px solid var(--primary);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h1 {
+            font-size: 2.2em;
+            color: var(--primary);
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: var(--text-gray);
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 0.9em;
+            color: var(--text-gray);
+            flex-wrap: wrap;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.3em;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+
+        .item-subtitle {
+            color: var(--text-gray);
+            font-weight: 500;
+            font-size: 0.95em;
+        }
+
+        .item-date {
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.9em;
+            background-color: #eff6ff;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .item-desc {
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-size: 0.95em;
+            margin-top: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        li {
+            margin-bottom: 5px;
+            line-height: 1.5;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .skill-category {
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .skill-list {
+            color: var(--text-gray);
+            font-size: 0.95em;
+        }
+
+        @media screen and (max-width: 600px) {
+            .item-header {
+                flex-direction: column;
+            }
+
+            .item-date {
+                margin-top: 5px;
+                display: inline-block;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cv-wrapper {
+                padding: 20px;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .cv-wrapper {
+                box-shadow: none;
+                border-top: none;
+                padding: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cv-wrapper">
+        <header>
+            <h1>นายณัฐวุฒิ บัวกล้า</h1>
+            <div class="subtitle">นักศึกษาวิศวกรรมคอมพิวเตอร์ | ประธานสโมสรนักศึกษา</div>
+            <div class="contact-info">
+                <span>รหัสนักศึกษา: 6612247046</span>
+                <span>มหาวิทยาลัยราชภัฏพิบูลสงคราม จ.พิษณุโลก</span>
+                <span>cpe.psru.ac.th</span>
+            </div>
+            <p style="margin-top: 15px; color: var(--text-gray); font-size: 0.95em; line-height: 1.6;">
+                ผู้มีความมุ่งมั่นในการเรียนรู้พัฒนาทักษะทางด้านเทคโนโลยี มีภาวะผู้นำสูง
+                และมีประสบการณ์ในการบริหารจัดการโครงการด้วยแนวคิด Agile Methodology
+                พร้อมที่จะนำทักษะทางวิศวกรรมคอมพิวเตอร์มาประยุกต์ใช้เพื่อการพัฒนาองค์กร
+            </p>
+        </header>
+
+        <div class="section">
+            <h2 class="section-title">ประสบการณ์และการทำงาน</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">ประธานสโมสรนักศึกษา</div>
+                        <div class="item-subtitle">คณะเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยราชภัฏพิบูลสงคราม</div>
+                    </div>
+                    <div class="item-date">2567 - 2568</div>
+                </div>
+                <div class="item-desc">
+                    <ul>
+                        <li>บริหารจัดการและเป็นศูนย์กลางประสานงานกิจกรรมเพื่อลดความขัดแย้ง (Departmental Silos)
+                            ระหว่างสาขาวิชาในคณะ</li>
+                        <li>เชื่อมโยงกิจกรรมสโมสรเข้ากับผลลัพธ์การเรียนรู้ระดับหลักสูตร (PLOs) เช่น
+                            ความรับผิดชอบต่อตนเอง สังคม และจรรยาบรรณวิชาชีพ</li>
+                        <li>ประยุกต์ใช้แอปพลิเคชัน "เด็กพิบูล" (Dek Pibul) เพื่อการลงทะเบียนและสื่อสารภายใน
+                            ลดความผิดพลาดของข้อมูล</li>
+                        <li>มีส่วนร่วมในการผลักดัน "Digital Identity" ให้กับคณะผ่านโซเชียลมีเดีย</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">ผู้ดำเนินการและพี่เลี้ยงค่ายพักแรม</div>
+                        <div class="item-subtitle">กิจกรรมหุ่นยนต์ รุ่นที่ 2 (ร่วมกับเครือข่าย SMTE)</div>
+                    </div>
+                    <div class="item-date">2567</div>
+                </div>
+                <div class="item-desc">
+                    <ul>
+                        <li>ถ่ายทอดความรู้ระบบควบคุมอัตโนมัติให้แก่นักเรียนระดับมัธยมศึกษาตอนปลาย
+                            (โรงเรียนพิษณุโลกพิทยาคม)</li>
+                        <li>ฝึกฝนและพัฒนาทักษะการสื่อสาร (Communication Skills) และการทำงานชุมชน</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">ประวัติการศึกษา</h2>
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <div class="item-title">ปริญญาตรี วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์</div>
+                        <div class="item-subtitle">คณะเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยราชภัฏพิบูลสงคราม</div>
+                    </div>
+                    <div class="item-date">2566 - ปัจจุบัน</div>
+                </div>
+                <div class="item-desc">
+                    <b>ความสนใจพิเศษ:</b> สถาปัตยกรรมบล็อกเชน (Blockchain), สัญญาอัจฉริยะ (Smart Contract)
+                    และคริปโตเคอเรนซี<br>
+                    <b>เป้าหมายสายอาชีพ:</b> วิศวกรซอฟต์แวร์, วิศวกรควบคุมดูแลระบบคอมพิวเตอร์ หรือผู้เชี่ยวชาญด้านระบบ
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">ทักษะและความสามารถ</h2>
+            <div class="skills-grid">
+                <div>
+                    <div class="skill-category">ทักษะวิชาชีพ (Hard Skills)</div>
+                    <div class="skill-list">
+                        <ul>
+                            <li>ความรู้ด้านฮาร์ดแวร์และซอฟต์แวร์เบื้องต้น</li>
+                            <li>Blockchain Technology & Smart Contract</li>
+                            <li>การพัฒนาและดูแลระบบเครือข่าย</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="skill-category">ทักษะการทำงานรอบด้าน (Soft Skills)</div>
+                    <div class="skill-list">
+                        <ul>
+                            <li>ภาวะผู้นำ (Leadership) & การจัดการแบบ Agile</li>
+                            <li>ทักษะการสื่อสารและเจรจาต่อรอง</li>
+                            <li>การทำงานเป็นทีม (Teamwork)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
